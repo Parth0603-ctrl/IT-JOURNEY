@@ -1,0 +1,1 @@
+print("consisteny beats talent when talent is not consistent")
